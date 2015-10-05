@@ -1,4 +1,4 @@
-Pour changer le lieu des ressources visuelles sur le rapport principal, il s'agit de changer l'expression sous son onglet "`Image`" de l'observateur de propriétés. <br/>
+Pour changer le lieu des ressources visuelles sur le rapport principal, il s'agit de changer l'expression sous son onglet "`Image`" de l'observateur de propriétés. <br/> <br/>
 ![image expression](http://s29.postimg.org/a90bh237b/imgexpr.png) <br/>
 <br/>
 Il y a deux éléments visuelles dans le rapport principal : <br/>
