@@ -4,7 +4,7 @@ Afin de lier un nouveau drilldown, ou de mettre à jour un drilldown existant, i
  * D'après des tests locaux, le "`Hyperlink when expression`" ne semble pas fonctionner correctement. <br/>
  * Le "`Hyperlink tooltip expression`" peut être modifié
  * Les "`Parameters`" sont nécessaires pour lier le rapport drilldown.
-     * Il faut, dans le moindre, avoir un paramètre "`_repo`", qui mène au path du drilldown sur le serveur.
+     * Il faut, dans le moindre, avoir un paramètre "`_repo`", qui mène au path du drilldown sur le serveur. Exemple : `"repo:/Ressources_CSCFN/Drilldowns/Rox/competence_drilldown_ele"`
      * De plus, il faut un paramètre pour chaque variable dans la requête. Par exemple, si la requête prend un numéro d'étudiant, un paramètre devrait être fourni avec le nom exact du paramètre, tel qu'il parait dans le rapport JasperSoft Studio.
 
 ![reportexecution_properties](http://s22.postimg.org/6as05h635/reportexecution_properties.png)
