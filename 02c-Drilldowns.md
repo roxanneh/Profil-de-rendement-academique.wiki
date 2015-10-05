@@ -17,3 +17,8 @@ Les rapports suivants contiennent un ou plusieurs drilldowns: <br/>
 >     * `Cliquez ici pour... -> hh_horizontal.jrxml` <br/>
 > * Moyenne des compétences au secondaire : <br/>
 >     * `E_CODECOURS -> competence_drilldown_sec.jrxml`<br/>
+<br/>
+
+***
+Afin de lier un nouveau drilldown, ou de mettre à jour un drilldown existant, il s'agit de modifier les champs dans l'onglet "`Hyperlink`" dans le panneau des propriétés. <br/>
+
