@@ -10,4 +10,6 @@ L'ordre des subreports dans le rapport principal est comme suit:<br/>
 >Détail 13 : Rendement au secondaire `(rendement_secondaire.JRXML)` <br/>
 >Détail 14 : Rendement au secondaire - Habiletés et habitudes de travail `(rendement_secondaire_HH.JRXML)` <br/>
 >Détail 15 : Condition d'obtention du diplôme `(condition_obtention.JRXML)` <br/>
->Détail 16 : Groupes de l'élève `(groupes.JRXML)`
+>Détail 16 : Groupes de l'élève `(groupes.JRXML)` <br/>
+
+Il n'y a aucun besoin de respecter cet ordre. Cette page est simplement une référence. 
