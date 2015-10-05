@@ -1,5 +1,5 @@
 Le rapport est organisé en trois sections majeurs: 
-* Le **rapport principal**, qui contient l'information démographique de l'élève ainsi que le corps du rapport
+* Le **rapport principal**, `profil_rapport_main`, qui contient l'information démographique de l'élève ainsi que le corps du rapport
 * Les **subreports**, qui peuplent le rapport principal
 * Les **drilldowns**, qui sont accessibles seulement lors du visionnement du rapport sur l'interface JasperReports Server, comme hyperliens sur leur données parentes. 
 
