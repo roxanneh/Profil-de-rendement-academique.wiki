@@ -7,4 +7,4 @@ Le liste suivante comprend les rapports et les tables qui sont particuliers pour
      * Ces tableaux puisent des donnés de l'application en ligne l'Atelier.
  * Les drilldowns des compétences (liste des évaluations):  <br/>
      * Ces tableaux puisent des donnés de l'application en ligne l'Atelier.
- * GP+ (occupe la bande Détail 11) <br/>
+ * GB+ (occupe la bande Détail 11) <br/>
